@@ -1,6 +1,6 @@
 In addition to providing ready shortcakes, this plug-in is also amazing because it includes a base class that can help you implement new shortcodes to follow a consistent pattern.
 
-# Step-by-step instructions on how to make our base class to create your shortcodes
+# Step-by-step instructions on how to extend our base class to create your shortcodes
 
 ## 1. At first, the namespacing
 
