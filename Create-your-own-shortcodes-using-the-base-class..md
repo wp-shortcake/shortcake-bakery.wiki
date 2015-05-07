@@ -130,6 +130,7 @@ class Facebook extends Shortcake_Bakery\Shortcodes\Shortcode {
 	}
 
 }
+```
 
 Remember that implementing this function is not something obligatory, and often is not necessary but, when appropriate, makes that shortcode the most amazing shortcode yet :)
 
