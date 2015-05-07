@@ -96,9 +96,24 @@ class Facebook extends Shortcake_Bakery\Shortcodes\Shortcode {
 
 Remember: in callback functions, you have to always return, not echo.
 
-## 4. Additional functions
+## 4. Registering your brand new shortcode
 
-### 4.1. Implementing a reverse function
+In your theme or plugin, add a filter called `'shortcake_bakery_shortcode_classes'` with a callback function that takes an `array` of `$classes`, add the desired class names and then return it. Example:
+
+```php
+add_filter( 'shortcake_bakery_shortcode_classes', 'foo_filter_shortcode_classes' );
+
+function foo_filter_shortcode_classes( $classes ) {
+	$classes[] = 'Shortcake_Bakery\Shortcodes\Foo';
+	return $classes;
+}
+```
+
+The plugin shortcode classes are autoloaded by the `autoload_shortcode_classes` function.
+
+## 5. Additional functions
+
+### 5.1. Implementing a reverse function
 
 In scenarios where your shortcode generates an embed code, or even when you want to avoid using HTML tags in the content while editing it, you can use `public static function reversal` to turn embed code or some HTML tags into a proper shortcode.
 
@@ -134,7 +149,7 @@ class Facebook extends Shortcake_Bakery\Shortcodes\Shortcode {
 
 Remember that implementing this function is not something obligatory, and often is not necessary but, when appropriate, makes that shortcode the most amazing shortcode yet :)
 
-### 4.2. Setting other actions
+### 5.2. Setting other actions
 
 In some situations, your shortcode may need to perform some additional actions. Most of the time, enqueuing some essential script or style so that shortcode is displayed properly.
 
