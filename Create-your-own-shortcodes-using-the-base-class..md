@@ -142,7 +142,7 @@ For this, you can create the `public static function setup_actions()`. This func
 
 There's no need to receive any parameters or return anything. But you can use `add_action` and any other convenient functions. See the example and - yes - it's Facebook again.
 
-```
+```php
 class Facebook extends Shortcake_Bakery\Shortcodes\Shortcode {
 
 	public static function get_shortcode_ui_args() {
